@@ -3,9 +3,6 @@ manufacturer: "MIDI Rock"
 port:
     in: "MIDI ROCK Joystick"
     out: "MIDI ROCK Joystick"
-pitch_wheel_change:
-  - min: -1892
-    max: 8192
 note_on:
   min: 81
   max: 88
@@ -17,6 +14,9 @@ note_on:
   # 86: red
   # 87: blue
   # 88: yellow
+pitch_wheel_change:
+  min: -8192
+  max: 8192
 control_change:
   - number: 9
     note: "potentiometer"
