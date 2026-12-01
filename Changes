@@ -2,6 +2,10 @@ Revision history for MIDI-Device
 
 {{$NEXT}}
   - Add the `share/sh-4d.yml` metadata file.
+  - Enhance tests!
+  - Improve documentation.
+  - Do proper path construction.
+  - Fix the `note_on` stanza in the joystick yaml.
 
 0.0301 2026-11-30 21:42:09
   - Update `note_on` messages in the drum machine yaml files.
