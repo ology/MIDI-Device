@@ -1,6 +1,7 @@
 Revision history for MIDI-Device
 
 {{$NEXT}}
+  - Add the `key_after_touch` message.
 
 0.0304 2026-11-30 22:32:09
   - Update some of the shared YAML files.
