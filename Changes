@@ -1,6 +1,7 @@
 Revision history for MIDI-Device
 
 {{$NEXT}}
+  - Update `note_on` messages in the drum machine yaml files.
 
 0.0300 2026-10-28 22:08:33
   - Add the `find()` method.
