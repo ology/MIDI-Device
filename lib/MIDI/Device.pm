@@ -138,6 +138,7 @@ Known device names:
   kaoss-pad-v     # Korg
   microkorg       # Korg
   midi-rock-stone # MIDI Rock
+  nvision         # Roland
   se-02           # Roland
   sh-4d           # Roland
   volca-drum      # Korg
