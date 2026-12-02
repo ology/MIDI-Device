@@ -2,7 +2,7 @@ package MIDI::Device;
 
 # ABSTRACT: MIDI device metadata
 
-our $VERSION = '0.0304';
+our $VERSION = '0.0305';
 
 use Moo;
 use strictures 2;
