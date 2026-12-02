@@ -18,22 +18,28 @@ use namespace::clean;
 =head1 SYNOPSIS
 
   use MIDI::Device ();
+
   my $device = MIDI::Device->new(name => 'midi-device-name'); # e.g. 'hpd-15'
   print 'Device: ', join(", ", $device->name, $device->manufacturer), "\n";
+  
   my $ccs = $device->cc; # [{ number => 1, name => 'Modulation' }, ...]
+  
   my $found = $device->find('control_change', 'pan'); # [{ note => "Panpot (PAN knob)", number => 10 }]
 
 =head1 DESCRIPTION
 
-This module is a point of reference for other C<MIDI::Device::*> modules. It
-contains device metadata. Currently, this is:
+This module contains device metadata and is a point of reference for
+other C<MIDI::Device::*> modules. Currently, this can have any of the
+following:
 
   name
   manufacturer
+  port
   note_on
   control_change
   program_change
   pitch_wheel_change
+  key_after_touch
 
 =head1 EXTENDING
 
