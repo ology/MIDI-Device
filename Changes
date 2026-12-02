@@ -4,6 +4,7 @@ Revision history for MIDI-Device
   - Add the `key_after_touch` message.
   - Improve documentation.
   - Improve YAML indents.
+  - Add the Roland "n/vision" synth.
 
 0.0304 2026-11-30 22:32:09
   - Update some of the shared YAML files.
