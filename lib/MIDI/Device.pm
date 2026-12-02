@@ -21,9 +21,9 @@ use namespace::clean;
 
   my $device = MIDI::Device->new(name => 'midi-device-name'); # e.g. 'hpd-15'
   print 'Device: ', join(", ", $device->name, $device->manufacturer), "\n";
-  
+
   my $ccs = $device->cc; # [{ number => 1, name => 'Modulation' }, ...]
-  
+
   my $found = $device->find('control_change', 'pan'); # [{ note => "Panpot (PAN knob)", number => 10 }]
 
 =head1 DESCRIPTION
